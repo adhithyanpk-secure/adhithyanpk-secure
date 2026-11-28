@@ -3,7 +3,7 @@
 
 🌟 **Cybersecurity Student | Python Developer | Tech Explorer | EEE Student**
 
-I'm currently a polytechnic student specializing in Electronics & Communication Engineering, with a deep curiosity for the world of cybersecurity. My journey goes beyond classrooms: I dive into coding with Python, experiment with AI, and even enjoy the art of video editing.
+I'm currently a polytechnic student specializing in Electrical and Electronics Engineering, with a deep curiosity for the world of cybersecurity. My journey goes beyond classrooms: I dive into coding with Python, experiment with AI, and even enjoy the art of video editing.
 
 ### About Me
 
